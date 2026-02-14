@@ -4,6 +4,9 @@
 
 ## Overview
 
+> **Project Status: On Hiatus**  
+> This project is temporarily on hold as of `November 2025`. I plan to resume development when time permits.
+
 Tap 'n Go is a cost-effective, RFID-based contactless fare and retail payment system designed for local transportation (e.g., jeepneys) and small-scale retailers (e.g., sari-sari stores) in semi-urban and rural areas.
 
 The system allows commuters and customers to simply “tap” their RFID card to pay fares or purchases, removing the need for cash handling. It provides an affordable, secure, and efficient digital payment alternative for communities that lack access to high-cost payment infrastructures.
